@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /workbench
+Disallow: /admin
+Disallow: /login
+Disallow: /profile
+Disallow: /verify
+Disallow: /classic/
+
+Sitemap: https://xinghsy.com/sitemap.xml
