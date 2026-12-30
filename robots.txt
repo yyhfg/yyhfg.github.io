@@ -8,4 +8,4 @@ Disallow: /profile
 Disallow: /verify
 Disallow: /classic/
 
-Sitemap: https://xinghsy.com/sitemap.xml
+Sitemap: https://yyhfg.github.io/sitemap.xml
